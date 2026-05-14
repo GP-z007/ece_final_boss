@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/CMakeFiles/bootloader
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/CMakeFiles/bootloader.rule
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/CMakeFiles/bootloader-complete.rule
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

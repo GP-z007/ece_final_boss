@@ -1,0 +1,869 @@
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/packet.c: In function 'packet_parser_feed':
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/packet.c:127:21: warning: unused variable 'c' [-Wunused-variable]
+  127 |             uint8_t c = crc8(hdr, 5);
+      |                     ^
+In file included from /Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:23:
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/semphr.h:37:6: error: #error "include FreeRTOS.h" must appear in source files before "include semphr.h"
+   37 |     #error "include FreeRTOS.h" must appear in source files before "include semphr.h"
+      |      ^~~~~
+In file included from /Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/semphr.h:40:
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:38:6: error: #error "include FreeRTOS.h" must appear in source files before "include queue.h"
+   38 |     #error "include FreeRTOS.h" must appear in source files before "include queue.h"
+      |      ^~~~~
+In file included from /Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:47:
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:38:6: error: #error "include FreeRTOS.h must appear in source files before include task.h"
+   38 |     #error "include FreeRTOS.h must appear in source files before include task.h"
+      |      ^~~~~
+In file included from /Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:41:
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/list.h:66:6: error: #error "FreeRTOS.h must be included before list.h"
+   66 |     #error "FreeRTOS.h must be included before list.h"
+      |      ^~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/list.h:151:25: error: unknown type name 'TickType_t'
+  151 |     configLIST_VOLATILE TickType_t xItemValue;          /*< The value being listed.  In most cases this is used to sort the list in ascending order. */
+      |                         ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/list.h:179:14: error: unknown type name 'UBaseType_t'
+  179 |     volatile UBaseType_t uxNumberOfItems;
+      |              ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/list.h: In function 'vListInitialise':
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/list.h:437:47: error: expected declaration specifiers before 'PRIVILEGED_FUNCTION'
+  437 | void vListInitialise( List_t * const pxList ) PRIVILEGED_FUNCTION;
+      |                                               ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/list.h:448:55: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+  448 | void vListInitialiseItem( ListItem_t * const pxItem ) PRIVILEGED_FUNCTION;
+      |                                                       ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/list.h:462:54: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+  462 |                   ListItem_t * const pxNewListItem ) PRIVILEGED_FUNCTION;
+      |                                                      ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/list.h:484:57: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+  484 |                      ListItem_t * const pxNewListItem ) PRIVILEGED_FUNCTION;
+      |                                                         ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/list.h:499:1: error: unknown type name 'UBaseType_t'
+  499 | UBaseType_t uxListRemove( ListItem_t * const pxItemToRemove ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/list.h:499:63: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+  499 | UBaseType_t uxListRemove( ListItem_t * const pxItemToRemove ) PRIVILEGED_FUNCTION;
+      |                                                               ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:92:1: warning: empty declaration
+   92 | struct tskTaskControlBlock; /* The old naming convention is used to prevent breaking kernel aware debuggers. */
+      | ^~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:93:38: error: storage class specified for parameter 'TaskHandle_t'
+   93 | typedef struct tskTaskControlBlock * TaskHandle_t;
+      |                                      ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:99:21: error: expected declaration specifiers or '...' before '*' token
+   99 | typedef BaseType_t (* TaskHookFunction_t)( void * );
+      |                     ^
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:110:3: error: storage class specified for parameter 'eTaskState'
+  110 | } eTaskState;
+      |   ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:120:3: error: storage class specified for parameter 'eNotifyAction'
+  120 | } eNotifyAction;
+      |   ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:129:5: error: unknown type name 'BaseType_t'
+  129 |     BaseType_t xOverflowCount;
+      |     ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:130:5: error: unknown type name 'TickType_t'
+  130 |     TickType_t xTimeOnEntering;
+      |     ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:131:3: error: storage class specified for parameter 'TimeOut_t'
+  131 | } TimeOut_t;
+      |   ^~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:141:3: error: storage class specified for parameter 'MemoryRegion_t'
+  141 | } MemoryRegion_t;
+      |   ^~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:148:5: error: unknown type name 'TaskFunction_t'
+  148 |     TaskFunction_t pvTaskCode;
+      |     ^~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:150:5: error: unknown type name 'configSTACK_DEPTH_TYPE'
+  150 |     configSTACK_DEPTH_TYPE usStackDepth;
+      |     ^~~~~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:152:5: error: unknown type name 'UBaseType_t'
+  152 |     UBaseType_t uxPriority;
+      |     ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:153:5: error: unknown type name 'StackType_t'
+  153 |     StackType_t * puxStackBuffer;
+      |     ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:154:5: error: expected specifier-qualifier-list before 'MemoryRegion_t'
+  154 |     MemoryRegion_t xRegions[ portNUM_CONFIGURABLE_REGIONS ];
+      |     ^~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:158:3: error: storage class specified for parameter 'TaskParameters_t'
+  158 | } TaskParameters_t;
+      |   ^~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:166:5: error: expected specifier-qualifier-list before 'TaskHandle_t'
+  166 |     TaskHandle_t xHandle;                         /**< The handle of the task to which the rest of the information in the structure relates. */
+      |     ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:182:3: error: storage class specified for parameter 'TaskStatus_t'
+  182 | } TaskStatus_t;
+      |   ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:192:3: error: storage class specified for parameter 'eSleepModeStatus'
+  192 | } eSleepModeStatus;
+      |   ^~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:746:31: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+  746 | void vTaskAllocateMPURegions( TaskHandle_t xTask,
+      |                               ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:747:37: error: type defaults to 'int' in declaration of 'MemoryRegion_t' [-Werror=implicit-int]
+  747 |                               const MemoryRegion_t * const pxRegions ) PRIVILEGED_FUNCTION;
+      |                                     ^~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:747:52: error: expected ';', ',' or ')' before '*' token
+  747 |                               const MemoryRegion_t * const pxRegions ) PRIVILEGED_FUNCTION;
+      |                                                    ^
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:785:19: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+  785 | void vTaskDelete( TaskHandle_t xTaskToDelete ) PRIVILEGED_FUNCTION;
+      |                   ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:834:24: error: unknown type name 'TickType_t'
+  834 | void vTaskDelay( const TickType_t xTicksToDelay ) PRIVILEGED_FUNCTION;
+      |                        ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:834:51: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+  834 | void vTaskDelay( const TickType_t xTicksToDelay ) PRIVILEGED_FUNCTION;
+      |                                                   ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:896:1: error: unknown type name 'BaseType_t'
+  896 | BaseType_t xTaskDelayUntil( TickType_t * const pxPreviousWakeTime,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:896:29: error: unknown type name 'TickType_t'
+  896 | BaseType_t xTaskDelayUntil( TickType_t * const pxPreviousWakeTime,
+      |                             ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:897:35: error: unknown type name 'TickType_t'
+  897 |                             const TickType_t xTimeIncrement ) PRIVILEGED_FUNCTION;
+      |                                   ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:938:1: error: unknown type name 'BaseType_t'
+  938 | BaseType_t xTaskAbortDelay( TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:938:29: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+  938 | BaseType_t xTaskAbortDelay( TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      |                             ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:982:1: error: unknown type name 'UBaseType_t'
+  982 | UBaseType_t uxTaskPriorityGet( const TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:982:38: error: type defaults to 'int' in declaration of 'TaskHandle_t' [-Werror=implicit-int]
+  982 | UBaseType_t uxTaskPriorityGet( const TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      |                                      ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:982:51: error: expected ';', ',' or ')' before 'xTask'
+  982 | UBaseType_t uxTaskPriorityGet( const TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      |                                                   ^~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:988:1: error: unknown type name 'UBaseType_t'
+  988 | UBaseType_t uxTaskPriorityGetFromISR( const TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:988:45: error: type defaults to 'int' in declaration of 'TaskHandle_t' [-Werror=implicit-int]
+  988 | UBaseType_t uxTaskPriorityGetFromISR( const TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      |                                             ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:988:58: error: expected ';', ',' or ')' before 'xTask'
+  988 | UBaseType_t uxTaskPriorityGetFromISR( const TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      |                                                          ^~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1004:1: error: expected declaration specifiers before 'eTaskState'
+ 1004 | eTaskState eTaskGetState( TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1057:20: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 1057 | void vTaskGetInfo( TaskHandle_t xTask,
+      |                    ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1058:20: error: expected declaration specifiers or '...' before 'TaskStatus_t'
+ 1058 |                    TaskStatus_t * pxTaskStatus,
+      |                    ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1059:20: error: unknown type name 'BaseType_t'
+ 1059 |                    BaseType_t xGetFreeStackSpace,
+      |                    ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1060:20: error: expected declaration specifiers or '...' before 'eTaskState'
+ 1060 |                    eTaskState eState ) PRIVILEGED_FUNCTION;
+      |                    ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1099:24: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 1099 | void vTaskPrioritySet( TaskHandle_t xTask,
+      |                        ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1100:24: error: unknown type name 'UBaseType_t'
+ 1100 |                        UBaseType_t uxNewPriority ) PRIVILEGED_FUNCTION;
+      |                        ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1148:20: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 1148 | void vTaskSuspend( TaskHandle_t xTaskToSuspend ) PRIVILEGED_FUNCTION;
+      |                    ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1194:19: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 1194 | void vTaskResume( TaskHandle_t xTaskToResume ) PRIVILEGED_FUNCTION;
+      |                   ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1220:1: error: unknown type name 'BaseType_t'
+ 1220 | BaseType_t xTaskResumeFromISR( TaskHandle_t xTaskToResume ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1220:32: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 1220 | BaseType_t xTaskResumeFromISR( TaskHandle_t xTaskToResume ) PRIVILEGED_FUNCTION;
+      |                                ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1252:34: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 1252 | void vTaskStartScheduler( void ) PRIVILEGED_FUNCTION;
+      |                                  ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1305:32: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 1305 | void vTaskEndScheduler( void ) PRIVILEGED_FUNCTION;
+      |                                ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1355:30: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 1355 | void vTaskSuspendAll( void ) PRIVILEGED_FUNCTION;
+      |                              ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1406:1: error: unknown type name 'BaseType_t'
+ 1406 | BaseType_t xTaskResumeAll( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1406:35: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 1406 | BaseType_t xTaskResumeAll( void ) PRIVILEGED_FUNCTION;
+      |                                   ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1418:1: error: unknown type name 'TickType_t'
+ 1418 | TickType_t xTaskGetTickCount( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1418:38: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 1418 | TickType_t xTaskGetTickCount( void ) PRIVILEGED_FUNCTION;
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1431:1: error: unknown type name 'TickType_t'
+ 1431 | TickType_t xTaskGetTickCountFromISR( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1431:45: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 1431 | TickType_t xTaskGetTickCountFromISR( void ) PRIVILEGED_FUNCTION;
+      |                                             ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1442:1: error: unknown type name 'UBaseType_t'
+ 1442 | UBaseType_t uxTaskGetNumberOfTasks( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1442:44: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 1442 | UBaseType_t uxTaskGetNumberOfTasks( void ) PRIVILEGED_FUNCTION;
+      |                                            ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1452:23: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 1452 | char * pcTaskGetName( TaskHandle_t xTaskToQuery ) PRIVILEGED_FUNCTION; /*lint !e971 Unqualified char types are allowed for strings and single characters only. */
+      |                       ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1465:1: error: expected declaration specifiers before 'TaskHandle_t'
+ 1465 | TaskHandle_t xTaskGetHandle( const char * pcNameToQuery ) PRIVILEGED_FUNCTION; /*lint !e971 Unqualified char types are allowed for strings and single characters only. */
+      | ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1513:1: error: unknown type name 'UBaseType_t'
+ 1513 | UBaseType_t uxTaskGetStackHighWaterMark( TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1513:42: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 1513 | UBaseType_t uxTaskGetStackHighWaterMark( TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      |                                          ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1538:1: error: unknown type name 'configSTACK_DEPTH_TYPE'
+ 1538 | configSTACK_DEPTH_TYPE uxTaskGetStackHighWaterMark2( TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1538:54: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 1538 | configSTACK_DEPTH_TYPE uxTaskGetStackHighWaterMark2( TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      |                                                      ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1641:1: error: unknown type name 'BaseType_t'
+ 1641 | BaseType_t xTaskCallApplicationTaskHook( TaskHandle_t xTask,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1641:42: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 1641 | BaseType_t xTaskCallApplicationTaskHook( TaskHandle_t xTask,
+      |                                          ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1651:1: error: expected declaration specifiers before 'TaskHandle_t'
+ 1651 | TaskHandle_t xTaskGetIdleTaskHandle( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1750:1: error: unknown type name 'UBaseType_t'
+ 1750 | UBaseType_t uxTaskGetSystemState( TaskStatus_t * const pxTaskStatusArray,
+      | ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1750:35: error: expected declaration specifiers or '...' before 'TaskStatus_t'
+ 1750 | UBaseType_t uxTaskGetSystemState( TaskStatus_t * const pxTaskStatusArray,
+      |                                   ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1751:41: error: unknown type name 'UBaseType_t'
+ 1751 |                                   const UBaseType_t uxArraySize,
+      |                                         ^~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/usb_cdc.c: In function 'usb_cdc_init':
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/usb_cdc.c:13:9: error: implicit declaration of function 'usb_serial_jtag_is_driver_installed'; did you mean 'usb_serial_jtag_driver_install'? [-Werror=implicit-function-declaration]
+   13 |     if (usb_serial_jtag_is_driver_installed()) {
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |         usb_serial_jtag_driver_install
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1752:35: error: unknown type name 'configRUN_TIME_COUNTER_TYPE'
+ 1752 |                                   configRUN_TIME_COUNTER_TYPE * const pulTotalRunTime ) PRIVILEGED_FUNCTION;
+      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1798:40: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 1798 | void vTaskList( char * pcWriteBuffer ) PRIVILEGED_FUNCTION; /*lint !e971 Unqualified char types are allowed for strings and single characters only. */
+      |                                        ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1849:51: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 1849 | void vTaskGetRunTimeStats( char * pcWriteBuffer ) PRIVILEGED_FUNCTION; /*lint !e971 Unqualified char types are allowed for strings and single characters only. */
+      |                                                   ^~~~~~~~~~~~~~~~~~~
+cc1: some warnings being treated as errors
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1886:1: error: unknown type name 'configRUN_TIME_COUNTER_TYPE'
+ 1886 | configRUN_TIME_COUNTER_TYPE ulTaskGetIdleRunTimeCounter( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+make[2]: *** [esp-idf/main/CMakeFiles/__idf_main.dir/usb_cdc.c.obj] Error 1
+make[2]: *** Waiting for unfinished jobs....
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1886:65: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 1886 | configRUN_TIME_COUNTER_TYPE ulTaskGetIdleRunTimeCounter( void ) PRIVILEGED_FUNCTION;
+      |                                                                 ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1887:1: error: unknown type name 'configRUN_TIME_COUNTER_TYPE'
+ 1887 | configRUN_TIME_COUNTER_TYPE ulTaskGetIdleRunTimePercent( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1887:65: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 1887 | configRUN_TIME_COUNTER_TYPE ulTaskGetIdleRunTimePercent( void ) PRIVILEGED_FUNCTION;
+      |                                                                 ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1992:1: error: unknown type name 'BaseType_t'
+ 1992 | BaseType_t xTaskGenericNotify( TaskHandle_t xTaskToNotify,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1992:32: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 1992 | BaseType_t xTaskGenericNotify( TaskHandle_t xTaskToNotify,
+      |                                ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1993:32: error: unknown type name 'UBaseType_t'
+ 1993 |                                UBaseType_t uxIndexToNotify,
+      |                                ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:1995:32: error: expected declaration specifiers or '...' before 'eNotifyAction'
+ 1995 |                                eNotifyAction eAction,
+      |                                ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2136:1: error: unknown type name 'BaseType_t'
+ 2136 | BaseType_t xTaskGenericNotifyFromISR( TaskHandle_t xTaskToNotify,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2136:39: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 2136 | BaseType_t xTaskGenericNotifyFromISR( TaskHandle_t xTaskToNotify,
+      |                                       ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2137:39: error: unknown type name 'UBaseType_t'
+ 2137 |                                       UBaseType_t uxIndexToNotify,
+      |                                       ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2139:39: error: expected declaration specifiers or '...' before 'eNotifyAction'
+ 2139 |                                       eNotifyAction eAction,
+      |                                       ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2141:39: error: unknown type name 'BaseType_t'
+ 2141 |                                       BaseType_t * pxHigherPriorityTaskWoken ) PRIVILEGED_FUNCTION;
+      |                                       ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2271:1: error: unknown type name 'BaseType_t'
+ 2271 | BaseType_t xTaskGenericNotifyWait( UBaseType_t uxIndexToWaitOn,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2271:36: error: unknown type name 'UBaseType_t'
+ 2271 | BaseType_t xTaskGenericNotifyWait( UBaseType_t uxIndexToWaitOn,
+      |                                    ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2275:36: error: unknown type name 'TickType_t'
+ 2275 |                                    TickType_t xTicksToWait ) PRIVILEGED_FUNCTION;
+      |                                    ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2427:37: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 2427 | void vTaskGenericNotifyGiveFromISR( TaskHandle_t xTaskToNotify,
+      |                                     ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2428:37: error: unknown type name 'UBaseType_t'
+ 2428 |                                     UBaseType_t uxIndexToNotify,
+      |                                     ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2429:37: error: unknown type name 'BaseType_t'
+ 2429 |                                     BaseType_t * pxHigherPriorityTaskWoken ) PRIVILEGED_FUNCTION;
+      |                                     ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2527:35: error: unknown type name 'UBaseType_t'
+ 2527 | uint32_t ulTaskGenericNotifyTake( UBaseType_t uxIndexToWaitOn,
+      |                                   ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2528:35: error: unknown type name 'BaseType_t'
+ 2528 |                                   BaseType_t xClearCountOnExit,
+      |                                   ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2529:35: error: unknown type name 'TickType_t'
+ 2529 |                                   TickType_t xTicksToWait ) PRIVILEGED_FUNCTION;
+      |                                   ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2586:1: error: unknown type name 'BaseType_t'
+ 2586 | BaseType_t xTaskGenericNotifyStateClear( TaskHandle_t xTask,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2586:42: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 2586 | BaseType_t xTaskGenericNotifyStateClear( TaskHandle_t xTask,
+      |                                          ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2587:42: error: unknown type name 'UBaseType_t'
+ 2587 |                                          UBaseType_t uxIndexToClear ) PRIVILEGED_FUNCTION;
+      |                                          ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2644:41: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 2644 | uint32_t ulTaskGenericNotifyValueClear( TaskHandle_t xTask,
+      |                                         ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2645:41: error: unknown type name 'UBaseType_t'
+ 2645 |                                         UBaseType_t uxIndexToClear,
+      |                                         ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2661:28: error: expected declaration specifiers or '...' before 'TimeOut_t'
+ 2661 | void vTaskSetTimeOutState( TimeOut_t * const pxTimeOut ) PRIVILEGED_FUNCTION;
+      |                            ^~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2741:1: error: unknown type name 'BaseType_t'
+ 2741 | BaseType_t xTaskCheckForTimeOut( TimeOut_t * const pxTimeOut,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2741:34: error: expected declaration specifiers or '...' before 'TimeOut_t'
+ 2741 | BaseType_t xTaskCheckForTimeOut( TimeOut_t * const pxTimeOut,
+      |                                  ^~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2742:34: error: unknown type name 'TickType_t'
+ 2742 |                                  TickType_t * const pxTicksToWait ) PRIVILEGED_FUNCTION;
+      |                                  ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2765:1: error: unknown type name 'BaseType_t'
+ 2765 | BaseType_t xTaskCatchUpTicks( TickType_t xTicksToCatchUp ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2765:31: error: unknown type name 'TickType_t'
+ 2765 | BaseType_t xTaskCatchUpTicks( TickType_t xTicksToCatchUp ) PRIVILEGED_FUNCTION;
+      |                               ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2792:1: error: unknown type name 'BaseType_t'
+ 2792 | BaseType_t xTaskIncrementTick( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2792:39: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 2792 | BaseType_t xTaskIncrementTick( void ) PRIVILEGED_FUNCTION;
+      |                                       ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2826:35: error: unknown type name 'TickType_t'
+ 2826 |                             const TickType_t xTicksToWait ) PRIVILEGED_FUNCTION;
+      |                                   ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2826:61: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 2826 |                             const TickType_t xTicksToWait ) PRIVILEGED_FUNCTION;
+      |                                                             ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2828:44: error: unknown type name 'TickType_t'
+ 2828 |                                      const TickType_t xItemValue,
+      |                                            ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2829:44: error: unknown type name 'TickType_t'
+ 2829 |                                      const TickType_t xTicksToWait ) PRIVILEGED_FUNCTION;
+      |                                            ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2829:70: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 2829 |                                      const TickType_t xTicksToWait ) PRIVILEGED_FUNCTION;
+      |                                                                      ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2843:39: error: unknown type name 'TickType_t'
+ 2843 |                                       TickType_t xTicksToWait,
+      |                                       ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2844:45: error: unknown type name 'BaseType_t'
+ 2844 |                                       const BaseType_t xWaitIndefinitely ) PRIVILEGED_FUNCTION;
+      |                                             ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2870:1: error: unknown type name 'BaseType_t'
+ 2870 | BaseType_t xTaskRemoveFromEventList( const List_t * const pxEventList ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2870:73: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 2870 | BaseType_t xTaskRemoveFromEventList( const List_t * const pxEventList ) PRIVILEGED_FUNCTION;
+      |                                                                         ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2872:47: error: unknown type name 'TickType_t'
+ 2872 |                                         const TickType_t xItemValue ) PRIVILEGED_FUNCTION;
+      |                                               ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2872:71: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 2872 |                                         const TickType_t xItemValue ) PRIVILEGED_FUNCTION;
+      |                                                                       ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2882:1: error: expected declaration specifiers before 'portDONT_DISCARD'
+ 2882 | portDONT_DISCARD void vTaskSwitchContext( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2888:1: error: unknown type name 'TickType_t'
+ 2888 | TickType_t uxTaskResetEventItemValue( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2888:46: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 2888 | TickType_t uxTaskResetEventItemValue( void ) PRIVILEGED_FUNCTION;
+      |                                              ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2893:1: error: expected declaration specifiers before 'TaskHandle_t'
+ 2893 | TaskHandle_t xTaskGetCurrentTaskHandle( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2899:31: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 2899 | void vTaskMissedYield( void ) PRIVILEGED_FUNCTION;
+      |                               ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2905:1: error: unknown type name 'BaseType_t'
+ 2905 | BaseType_t xTaskGetSchedulerState( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2905:43: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'PRIVILEGED_FUNCTION'
+ 2905 | BaseType_t xTaskGetSchedulerState( void ) PRIVILEGED_FUNCTION;
+      |                                           ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2911:1: error: unknown type name 'BaseType_t'
+ 2911 | BaseType_t xTaskPriorityInherit( TaskHandle_t const pxMutexHolder ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2911:34: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 2911 | BaseType_t xTaskPriorityInherit( TaskHandle_t const pxMutexHolder ) PRIVILEGED_FUNCTION;
+      |                                  ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2917:1: error: unknown type name 'BaseType_t'
+ 2917 | BaseType_t xTaskPriorityDisinherit( TaskHandle_t const pxMutexHolder ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2917:37: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 2917 | BaseType_t xTaskPriorityDisinherit( TaskHandle_t const pxMutexHolder ) PRIVILEGED_FUNCTION;
+      |                                     ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2927:43: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 2927 | void vTaskPriorityDisinheritAfterTimeout( TaskHandle_t const pxMutexHolder,
+      |                                           ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2928:43: error: unknown type name 'UBaseType_t'
+ 2928 |                                           UBaseType_t uxHighestPriorityWaitingTask ) PRIVILEGED_FUNCTION;
+      |                                           ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2933:1: error: unknown type name 'UBaseType_t'
+ 2933 | UBaseType_t uxTaskGetTaskNumber( TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2933:34: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 2933 | UBaseType_t uxTaskGetTaskNumber( TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+      |                                  ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2939:26: error: expected declaration specifiers or '...' before 'TaskHandle_t'
+ 2939 | void vTaskSetTaskNumber( TaskHandle_t xTask,
+      |                          ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2940:32: error: unknown type name 'UBaseType_t'
+ 2940 |                          const UBaseType_t uxHandle ) PRIVILEGED_FUNCTION;
+      |                                ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2950:21: error: unknown type name 'TickType_t'
+ 2950 | void vTaskStepTick( TickType_t xTicksToJump ) PRIVILEGED_FUNCTION;
+      |                     ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2966:1: error: expected declaration specifiers before 'eSleepModeStatus'
+ 2966 | eSleepModeStatus eTaskConfirmSleepModeStatus( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2972:1: error: expected declaration specifiers before 'TaskHandle_t'
+ 2972 | TaskHandle_t pvTaskIncrementMutexHeldCount( void ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:2978:36: error: expected declaration specifiers or '...' before 'TimeOut_t'
+ 2978 | void vTaskInternalSetTimeOutState( TimeOut_t * const pxTimeOut ) PRIVILEGED_FUNCTION;
+      |                                    ^~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:54:1: warning: empty declaration
+   54 | struct QueueDefinition; /* Using old naming convention so as not to break kernel aware debuggers. */
+      | ^~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:55:36: error: storage class specified for parameter 'QueueHandle_t'
+   55 | typedef struct QueueDefinition   * QueueHandle_t;
+      |                                    ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:62:36: error: storage class specified for parameter 'QueueSetHandle_t'
+   62 | typedef struct QueueDefinition   * QueueSetHandle_t;
+      |                                    ^~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:69:36: error: storage class specified for parameter 'QueueSetMemberHandle_t'
+   69 | typedef struct QueueDefinition   * QueueSetMemberHandle_t;
+      |                                    ^~~~~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:624:1: error: unknown type name 'BaseType_t'
+  624 | BaseType_t xQueueGenericSend( QueueHandle_t xQueue,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:624:31: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+  624 | BaseType_t xQueueGenericSend( QueueHandle_t xQueue,
+      |                               ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:626:31: error: unknown type name 'TickType_t'
+  626 |                               TickType_t xTicksToWait,
+      |                               ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:627:37: error: unknown type name 'BaseType_t'
+  627 |                               const BaseType_t xCopyPosition ) PRIVILEGED_FUNCTION;
+      |                                     ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:713:1: error: unknown type name 'BaseType_t'
+  713 | BaseType_t xQueuePeek( QueueHandle_t xQueue,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:713:24: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+  713 | BaseType_t xQueuePeek( QueueHandle_t xQueue,
+      |                        ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:715:24: error: unknown type name 'TickType_t'
+  715 |                        TickType_t xTicksToWait ) PRIVILEGED_FUNCTION;
+      |                        ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:741:1: error: unknown type name 'BaseType_t'
+  741 | BaseType_t xQueuePeekFromISR( QueueHandle_t xQueue,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:741:31: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+  741 | BaseType_t xQueuePeekFromISR( QueueHandle_t xQueue,
+      |                               ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:825:1: error: unknown type name 'BaseType_t'
+  825 | BaseType_t xQueueReceive( QueueHandle_t xQueue,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:825:27: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+  825 | BaseType_t xQueueReceive( QueueHandle_t xQueue,
+      |                           ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:827:27: error: unknown type name 'TickType_t'
+  827 |                           TickType_t xTicksToWait ) PRIVILEGED_FUNCTION;
+      |                           ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:839:1: error: unknown type name 'UBaseType_t'
+  839 | UBaseType_t uxQueueMessagesWaiting( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:839:43: error: type defaults to 'int' in declaration of 'QueueHandle_t' [-Werror=implicit-int]
+  839 | UBaseType_t uxQueueMessagesWaiting( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      |                                           ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:839:57: error: expected ';', ',' or ')' before 'xQueue'
+  839 | UBaseType_t uxQueueMessagesWaiting( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      |                                                         ^~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:853:1: error: unknown type name 'UBaseType_t'
+  853 | UBaseType_t uxQueueSpacesAvailable( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:853:43: error: type defaults to 'int' in declaration of 'QueueHandle_t' [-Werror=implicit-int]
+  853 | UBaseType_t uxQueueSpacesAvailable( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      |                                           ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:853:57: error: expected ';', ',' or ')' before 'xQueue'
+  853 | UBaseType_t uxQueueSpacesAvailable( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      |                                                         ^~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:864:20: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+  864 | void vQueueDelete( QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      |                    ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1203:1: error: unknown type name 'BaseType_t'
+ 1203 | BaseType_t xQueueGenericSendFromISR( QueueHandle_t xQueue,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1203:38: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1203 | BaseType_t xQueueGenericSendFromISR( QueueHandle_t xQueue,
+      |                                      ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1205:38: error: unknown type name 'BaseType_t'
+ 1205 |                                      BaseType_t * const pxHigherPriorityTaskWoken,
+      |                                      ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1206:44: error: unknown type name 'BaseType_t'
+ 1206 |                                      const BaseType_t xCopyPosition ) PRIVILEGED_FUNCTION;
+      |                                            ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1207:1: error: unknown type name 'BaseType_t'
+ 1207 | BaseType_t xQueueGiveFromISR( QueueHandle_t xQueue,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1207:31: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1207 | BaseType_t xQueueGiveFromISR( QueueHandle_t xQueue,
+      |                               ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1208:31: error: unknown type name 'BaseType_t'
+ 1208 |                               BaseType_t * const pxHigherPriorityTaskWoken ) PRIVILEGED_FUNCTION;
+      |                               ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1288:1: error: unknown type name 'BaseType_t'
+ 1288 | BaseType_t xQueueReceiveFromISR( QueueHandle_t xQueue,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1288:34: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1288 | BaseType_t xQueueReceiveFromISR( QueueHandle_t xQueue,
+      |                                  ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1290:34: error: unknown type name 'BaseType_t'
+ 1290 |                                  BaseType_t * const pxHigherPriorityTaskWoken ) PRIVILEGED_FUNCTION;
+      |                                  ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1298:1: error: unknown type name 'BaseType_t'
+ 1298 | BaseType_t xQueueIsQueueEmptyFromISR( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1298:45: error: type defaults to 'int' in declaration of 'QueueHandle_t' [-Werror=implicit-int]
+ 1298 | BaseType_t xQueueIsQueueEmptyFromISR( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      |                                             ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1298:59: error: expected ';', ',' or ')' before 'xQueue'
+ 1298 | BaseType_t xQueueIsQueueEmptyFromISR( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      |                                                           ^~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1306:1: error: unknown type name 'BaseType_t'
+ 1306 | BaseType_t xQueueIsQueueFullFromISR( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1306:44: error: type defaults to 'int' in declaration of 'QueueHandle_t' [-Werror=implicit-int]
+ 1306 | BaseType_t xQueueIsQueueFullFromISR( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      |                                            ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1306:58: error: expected ';', ',' or ')' before 'xQueue'
+ 1306 | BaseType_t xQueueIsQueueFullFromISR( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      |                                                          ^~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1314:1: error: unknown type name 'UBaseType_t'
+ 1314 | UBaseType_t uxQueueMessagesWaitingFromISR( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1314:50: error: type defaults to 'int' in declaration of 'QueueHandle_t' [-Werror=implicit-int]
+ 1314 | UBaseType_t uxQueueMessagesWaitingFromISR( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      |                                                  ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1314:64: error: expected ';', ',' or ')' before 'xQueue'
+ 1314 | UBaseType_t uxQueueMessagesWaitingFromISR( const QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      |                                                                ^~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1327:1: error: unknown type name 'BaseType_t'
+ 1327 | BaseType_t xQueueCRSendFromISR( QueueHandle_t xQueue,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1327:33: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1327 | BaseType_t xQueueCRSendFromISR( QueueHandle_t xQueue,
+      |                                 ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1329:33: error: unknown type name 'BaseType_t'
+ 1329 |                                 BaseType_t xCoRoutinePreviouslyWoken );
+      |                                 ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1330:1: error: unknown type name 'BaseType_t'
+ 1330 | BaseType_t xQueueCRReceiveFromISR( QueueHandle_t xQueue,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1330:36: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1330 | BaseType_t xQueueCRReceiveFromISR( QueueHandle_t xQueue,
+      |                                    ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1332:36: error: unknown type name 'BaseType_t'
+ 1332 |                                    BaseType_t * pxTaskWoken );
+      |                                    ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1333:1: error: unknown type name 'BaseType_t'
+ 1333 | BaseType_t xQueueCRSend( QueueHandle_t xQueue,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1333:26: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1333 | BaseType_t xQueueCRSend( QueueHandle_t xQueue,
+      |                          ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1335:26: error: unknown type name 'TickType_t'
+ 1335 |                          TickType_t xTicksToWait );
+      |                          ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1336:1: error: unknown type name 'BaseType_t'
+ 1336 | BaseType_t xQueueCRReceive( QueueHandle_t xQueue,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1336:29: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1336 | BaseType_t xQueueCRReceive( QueueHandle_t xQueue,
+      |                             ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1338:29: error: unknown type name 'TickType_t'
+ 1338 |                             TickType_t xTicksToWait );
+      |                             ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1345:1: error: expected declaration specifiers before 'QueueHandle_t'
+ 1345 | QueueHandle_t xQueueCreateMutex( const uint8_t ucQueueType ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1346:1: error: expected declaration specifiers before 'QueueHandle_t'
+ 1346 | QueueHandle_t xQueueCreateMutexStatic( const uint8_t ucQueueType,
+      | ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1348:1: error: expected declaration specifiers before 'QueueHandle_t'
+ 1348 | QueueHandle_t xQueueCreateCountingSemaphore( const UBaseType_t uxMaxCount,
+      | ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1350:1: error: expected declaration specifiers before 'QueueHandle_t'
+ 1350 | QueueHandle_t xQueueCreateCountingSemaphoreStatic( const UBaseType_t uxMaxCount,
+      | ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1353:1: error: unknown type name 'BaseType_t'
+ 1353 | BaseType_t xQueueSemaphoreTake( QueueHandle_t xQueue,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1353:33: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1353 | BaseType_t xQueueSemaphoreTake( QueueHandle_t xQueue,
+      |                                 ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1354:33: error: unknown type name 'TickType_t'
+ 1354 |                                 TickType_t xTicksToWait ) PRIVILEGED_FUNCTION;
+      |                                 ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1355:1: error: expected declaration specifiers before 'TaskHandle_t'
+ 1355 | TaskHandle_t xQueueGetMutexHolder( QueueHandle_t xSemaphore ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1356:1: error: expected declaration specifiers before 'TaskHandle_t'
+ 1356 | TaskHandle_t xQueueGetMutexHolderFromISR( QueueHandle_t xSemaphore ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1362:1: error: unknown type name 'BaseType_t'
+ 1362 | BaseType_t xQueueTakeMutexRecursive( QueueHandle_t xMutex,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1362:38: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1362 | BaseType_t xQueueTakeMutexRecursive( QueueHandle_t xMutex,
+      |                                      ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1363:38: error: unknown type name 'TickType_t'
+ 1363 |                                      TickType_t xTicksToWait ) PRIVILEGED_FUNCTION;
+      |                                      ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1364:1: error: unknown type name 'BaseType_t'
+ 1364 | BaseType_t xQueueGiveMutexRecursive( QueueHandle_t xMutex ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1364:38: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1364 | BaseType_t xQueueGiveMutexRecursive( QueueHandle_t xMutex ) PRIVILEGED_FUNCTION;
+      |                                      ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1522:1: error: expected declaration specifiers before 'QueueSetHandle_t'
+ 1522 | QueueSetHandle_t xQueueCreateSet( const UBaseType_t uxEventQueueLength ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1546:1: error: unknown type name 'BaseType_t'
+ 1546 | BaseType_t xQueueAddToSet( QueueSetMemberHandle_t xQueueOrSemaphore,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1546:28: error: expected declaration specifiers or '...' before 'QueueSetMemberHandle_t'
+ 1546 | BaseType_t xQueueAddToSet( QueueSetMemberHandle_t xQueueOrSemaphore,
+      |                            ^~~~~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1547:28: error: expected declaration specifiers or '...' before 'QueueSetHandle_t'
+ 1547 |                            QueueSetHandle_t xQueueSet ) PRIVILEGED_FUNCTION;
+      |                            ^~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1566:1: error: unknown type name 'BaseType_t'
+ 1566 | BaseType_t xQueueRemoveFromSet( QueueSetMemberHandle_t xQueueOrSemaphore,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1566:33: error: expected declaration specifiers or '...' before 'QueueSetMemberHandle_t'
+ 1566 | BaseType_t xQueueRemoveFromSet( QueueSetMemberHandle_t xQueueOrSemaphore,
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1567:33: error: expected declaration specifiers or '...' before 'QueueSetHandle_t'
+ 1567 |                                 QueueSetHandle_t xQueueSet ) PRIVILEGED_FUNCTION;
+      |                                 ^~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1603:1: error: expected declaration specifiers before 'QueueSetMemberHandle_t'
+ 1603 | QueueSetMemberHandle_t xQueueSelectFromSet( QueueSetHandle_t xQueueSet,
+      | ^~~~~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1609:1: error: expected declaration specifiers before 'QueueSetMemberHandle_t'
+ 1609 | QueueSetMemberHandle_t xQueueSelectFromSetFromISR( QueueSetHandle_t xQueueSet ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1614:38: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1614 | void vQueueWaitForMessageRestricted( QueueHandle_t xQueue,
+      |                                      ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1615:38: error: unknown type name 'TickType_t'
+ 1615 |                                      TickType_t xTicksToWait,
+      |                                      ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1616:44: error: unknown type name 'BaseType_t'
+ 1616 |                                      const BaseType_t xWaitIndefinitely ) PRIVILEGED_FUNCTION;
+      |                                            ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1617:1: error: unknown type name 'BaseType_t'
+ 1617 | BaseType_t xQueueGenericReset( QueueHandle_t xQueue,
+      | ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1617:32: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1617 | BaseType_t xQueueGenericReset( QueueHandle_t xQueue,
+      |                                ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1618:32: error: unknown type name 'BaseType_t'
+ 1618 |                                BaseType_t xNewQueue ) PRIVILEGED_FUNCTION;
+      |                                ^~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1619:28: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1619 | void vQueueSetQueueNumber( QueueHandle_t xQueue,
+      |                            ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1620:28: error: unknown type name 'UBaseType_t'
+ 1620 |                            UBaseType_t uxQueueNumber ) PRIVILEGED_FUNCTION;
+      |                            ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1621:1: error: unknown type name 'UBaseType_t'
+ 1621 | UBaseType_t uxQueueGetQueueNumber( QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      | ^~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1621:36: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1621 | UBaseType_t uxQueueGetQueueNumber( QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      |                                    ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h:1622:30: error: expected declaration specifiers or '...' before 'QueueHandle_t'
+ 1622 | uint8_t ucQueueGetQueueType( QueueHandle_t xQueue ) PRIVILEGED_FUNCTION;
+      |                              ^~~~~~~~~~~~~
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/semphr.h:42:23: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'SemaphoreHandle_t'
+   42 | typedef QueueHandle_t SemaphoreHandle_t;
+      |                       ^~~~~~~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:26:20: error: storage class specified for parameter 'TAG'
+   26 | static const char *TAG = "actuators";
+      |                    ^~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:26:1: error: parameter 'TAG' is initialized
+   26 | static const char *TAG = "actuators";
+      | ^~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:49:3: error: storage class specified for parameter 'scheduled_timer_t'
+   49 | } scheduled_timer_t;
+      |   ^~~~~~~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:51:26: error: expected '=', ',', ';', 'asm' or '__attribute__' before 's_timers'
+   51 | static scheduled_timer_t s_timers[MAX_TIMERS];
+      |                          ^~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:52:8: error: unknown type name 'SemaphoreHandle_t'
+   52 | static SemaphoreHandle_t s_state_mutex = NULL;
+      |        ^~~~~~~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:52:26: error: storage class specified for parameter 's_state_mutex'
+   52 | static SemaphoreHandle_t s_state_mutex = NULL;
+      |                          ^~~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:52:1: error: parameter 's_state_mutex' is initialized
+   52 | static SemaphoreHandle_t s_state_mutex = NULL;
+      | ^~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:53:16: error: storage class specified for parameter 's_remote_severity'
+   53 | static uint8_t s_remote_severity = SEV_CLEAR;
+      |                ^~~~~~~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:53:1: error: parameter 's_remote_severity' is initialized
+   53 | static uint8_t s_remote_severity = SEV_CLEAR;
+      | ^~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:54:13: error: storage class specified for parameter 's_posture_alert_active'
+   54 | static bool s_posture_alert_active = false;
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:54:1: error: parameter 's_posture_alert_active' is initialized
+   54 | static bool s_posture_alert_active = false;
+      | ^~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:55:16: error: storage class specified for parameter 's_active_mode'
+   55 | static uint8_t s_active_mode = SEV_CLEAR;
+      |                ^~~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:55:1: error: parameter 's_active_mode' is initialized
+   55 | static uint8_t s_active_mode = SEV_CLEAR;
+      | ^~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:58:13: error: storage class specified for parameter 'buzzer_on'
+   58 | static void buzzer_on(uint32_t freq_hz);
+      |             ^~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:59:13: error: storage class specified for parameter 'buzzer_off'
+   59 | static void buzzer_off(void);
+      |             ^~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:60:13: error: storage class specified for parameter 'vibrator_on'
+   60 | static void vibrator_on(void);
+      |             ^~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:61:13: error: storage class specified for parameter 'vibrator_off'
+   61 | static void vibrator_off(void);
+      |             ^~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:62:13: error: storage class specified for parameter 'cancel_all_timers_locked'
+   62 | static void cancel_all_timers_locked(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:63:27: error: storage class specified for parameter 'schedule_once'
+   63 | static esp_timer_handle_t schedule_once(uint64_t delay_us, esp_timer_cb_t cb, void *arg);
+      |                           ^~~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:64:13: error: storage class specified for parameter 'apply_mode_locked'
+   64 | static void apply_mode_locked(uint8_t mode);
+      |             ^~~~~~~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:65:16: error: storage class specified for parameter 'compute_mode_locked'
+   65 | static uint8_t compute_mode_locked(void);
+      |                ^~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:66:13: error: storage class specified for parameter 'scheduled_timer_dispatch'
+   66 | static void scheduled_timer_dispatch(void *arg);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:70:40: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+   70 | static void cb_buzzer_off(void *arg)   { (void)arg; buzzer_off(); }
+      |                                        ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:71:40: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+   71 | static void cb_vibrator_off(void *arg) { (void)arg; vibrator_off(); }
+      |                                        ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:75:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+   75 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:83:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+   83 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:90:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+   90 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:98:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+   98 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:112:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+  112 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:127:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+  127 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:149:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+  149 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:157:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+  157 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:209:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+  209 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:216:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+  216 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:222:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+  222 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:227:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+  227 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:232:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+  232 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:246:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+  246 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:298:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+  298 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:360:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+  360 | {
+      | ^
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:378:1: error: expected '=', ',', ';', 'asm' or '__attribute__' before '{' token
+  378 | {
+      | ^
+/Users/gokulprasath/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/list.h:437:6: error: old-style parameter declarations in prototyped function definition
+  437 | void vListInitialise( List_t * const pxList ) PRIVILEGED_FUNCTION;
+      |      ^~~~~~~~~~~~~~~
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/actuators.c:389: error: expected '{' at end of input
+cc1: some warnings being treated as errors
+make[2]: *** [esp-idf/main/CMakeFiles/__idf_main.dir/actuators.c.obj] Error 1
+make[1]: *** [esp-idf/main/CMakeFiles/__idf_main.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+make: *** [all] Error 2

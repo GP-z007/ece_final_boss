@@ -1,0 +1,2 @@
+/Users/gokulprasath/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20240530/xtensa-esp-elf/bin/xtensa-esp32s3-elf-ar qc libmain.a CMakeFiles/__idf_main.dir/main.c.obj CMakeFiles/__idf_main.dir/camera.c.obj CMakeFiles/__idf_main.dir/imu.c.obj CMakeFiles/__idf_main.dir/usb_cdc.c.obj CMakeFiles/__idf_main.dir/packet.c.obj CMakeFiles/__idf_main.dir/actuators.c.obj CMakeFiles/__idf_main.dir/alert.c.obj
+/Users/gokulprasath/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20240530/xtensa-esp-elf/bin/xtensa-esp32s3-elf-ranlib libmain.a

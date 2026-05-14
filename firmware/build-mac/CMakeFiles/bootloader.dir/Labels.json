@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/build-mac/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

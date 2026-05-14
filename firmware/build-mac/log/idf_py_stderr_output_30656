@@ -1,0 +1,10 @@
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/usb_cdc.c: In function 'usb_cdc_init':
+/Users/gokulprasath/Desktop/LPU/Class/SEM2/FINALLE/firmware/main/usb_cdc.c:13:9: error: implicit declaration of function 'usb_serial_jtag_is_driver_installed'; did you mean 'usb_serial_jtag_driver_install'? [-Werror=implicit-function-declaration]
+   13 |     if (usb_serial_jtag_is_driver_installed()) {
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |         usb_serial_jtag_driver_install
+cc1: some warnings being treated as errors
+make[2]: *** [esp-idf/main/CMakeFiles/__idf_main.dir/usb_cdc.c.obj] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[1]: *** [esp-idf/main/CMakeFiles/__idf_main.dir/all] Error 2
+make: *** [all] Error 2

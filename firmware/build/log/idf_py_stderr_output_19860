@@ -1,0 +1,1 @@
+info: Trying to set symbol ESP_CONSOLE_SECONDARY_NONE to n, but it is currently selected by choice ESP_CONSOLE_SECONDARY. For setting it to n, set another choice symbol to y instead.
